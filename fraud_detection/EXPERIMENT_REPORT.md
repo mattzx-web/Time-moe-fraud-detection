@@ -178,13 +178,9 @@ def train_epoch(..., epoch=0):
 
 ## Server Configuration
 
-**SSH Access**:
-```
-Host: region-46.seetacloud.com
-Port: 37633
-User: root
-Password: x/bBXXMikwQs
-```
+**SSH Access**: Remote training access is provided through private operator
+configuration. Public project files must not store hostnames, ports, users, or
+passwords.
 
 **GPU**: Tesla V100-PCIE-32GB (32GB memory)
 

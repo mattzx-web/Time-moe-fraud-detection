@@ -114,8 +114,8 @@
 
 ### Pilot 1: Diversity-Promoting Router Loss + Expert Dropout
 
-**SSH**: ssh -p 37633 root@region-46.seetacloud.com
-**Password**: x/bBXXMikwQs
+Remote training access is provided through private operator configuration.
+Public project files must not store hostnames, ports, users, or passwords.
 
 **Code modifications**:
 1. Add entropy term to auxiliary loss
@@ -134,9 +134,6 @@
 
 ## Server Access
 
-```
-ssh -p 37633 root@region-46.seetacloud.com
-Password: x/bBXXMikwQs
-```
+Use the private operator configuration for remote training access.
 
 Code location: `/root/Time-MOE-Fraud/`

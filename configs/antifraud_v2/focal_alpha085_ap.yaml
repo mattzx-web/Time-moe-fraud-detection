@@ -1,0 +1,22 @@
+# Short-run anti-fraud experiment focused on AP and low-FPR recall.
+data_dir: /path/to/preprocessed/outputs
+output_dir: /path/to/outputs/timemoe_antifraud_v2_focal_alpha085_ap
+timestamp: seq_v1
+seq_len: 25
+num_experts: 8
+half_life_days: 28
+expert_capacity_factor: 1.25
+
+epochs: 30
+early_stopping_patience: 8
+best_metric: ap
+
+focal_alpha: 0.85
+focal_gamma: 2.0
+l_aux_weight: 0.5
+
+top_k_switch_epoch: 40
+top_k_before_switch: 2
+top_k_after_switch: 1
+router_temp_low: 1.0
+router_temp_cooldown_epochs: 30
