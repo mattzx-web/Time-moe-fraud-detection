@@ -1,6 +1,6 @@
-# GAR Feature Generator
+# Time-MoE Fraud Detection
 
-GAR Feature Generator is a Time-MoE based anti-fraud research project for
+Time-MoE Fraud Detection is a Time-MoE based anti-fraud research project for
 financial transaction sequences. It focuses on robust fraud detection under
 temporal distribution shift: changing fraud amounts, changing attack cadence,
 class imbalance, and unstable Mixture-of-Experts routing.
